@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --font-mono: 'JetBrains Mono', 'Roboto Mono', monospace;
+}
+
+:root {
+  --bg-color: #0a0a0b;
+  --card-bg: #151619;
+  --text-primary: #FFFFFF;
+  --text-secondary: #8E9299;
+  --accent: #3b82f6;
+  --accent-glow: rgba(59, 130, 246, 0.5);
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-primary);
+  font-family: var(--font-mono);
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+.hardware-card {
+  background-color: var(--card-bg);
+  border: 1px solid #2a2b2f;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.lcd-display {
+  background: #1a1b1e;
+  border: 1px inset #2a2b2f;
+  color: #00ff41;
+  font-family: var(--font-mono);
+  text-shadow: 0 0 5px rgba(0, 255, 65, 0.5);
+}
+
+.scanner-line {
+  height: 2px;
+  background: var(--accent);
+  box-shadow: 0 0 15px var(--accent-glow);
+  position: absolute;
+  width: 100%;
+  z-index: 10;
+}
+
+@keyframes scan {
+  0% { top: 0%; }
+  100% { top: 100%; }
+}
+
+.animate-scan {
+  animation: scan 3s linear infinite;
+}

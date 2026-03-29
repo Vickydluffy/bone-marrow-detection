@@ -1,0 +1,7 @@
+{
+  "name": "Bone Marrow Segmentation AI",
+  "description": "Advanced medical image analysis tool for bone marrow detection and segmentation using Gemini 3.1 Pro vision capabilities.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

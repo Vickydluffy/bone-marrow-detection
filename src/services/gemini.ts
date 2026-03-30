@@ -14,7 +14,7 @@ export interface SegmentationResult {
 }
 
 export async function analyzeBoneMarrow(base64Image: string, mimeType: string): Promise<SegmentationResult> {
-  const model = "gemini-3.1-pro-preview";
+  const model = "gemini-2.5-flash-lite";
   
   const prompt = `
     You are a medical imaging expert. Analyze this image for bone marrow detection and segmentation.
